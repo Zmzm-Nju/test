@@ -1,0 +1,3 @@
+/controllers/*/*.exe
+/controllers/*/build/emcc/*
+/controllers/*/build/release/*

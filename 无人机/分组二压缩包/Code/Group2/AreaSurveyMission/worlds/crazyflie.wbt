@@ -1,0 +1,175 @@
+#VRML_SIM R2023b utf8
+
+EXTERNPROTO "../protos/UAV.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/appearances/protos/SandyGround.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/manhole/protos/SquareManhole.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/buildings/protos/Windmill.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/buildings/protos/SmallManor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/CardboardBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/vehicles/protos/tesla/TeslaModel3Simple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/trees/protos/Pine.proto"
+
+WorldInfo {
+  info [
+    "Bitcraze's Crazyflie drone."
+    "This simulation allows you to pilot the drone with your keyboard."
+  ]
+  title "Crazyflie"
+}
+Viewpoint {
+  orientation 0.1894915269315757 -0.6934260690319531 -0.6951641878060412 5.449969038613249
+  position -1.169638123138815 -0.8737111148935769 1.3926978126796283
+  follow "uav0"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+  size 400 400
+  tileSize 6 6
+  appearance SandyGround {
+  }
+}
+SquareManhole {
+  name "manhole0"
+  size 0.3 0.3 0.05
+}
+SquareManhole {
+  translation 0 0.6 0
+  name "manhole1"
+  size 0.3 0.3 0.05
+}
+SquareManhole {
+  translation 0.6 0 0
+  name "manhole2"
+  size 0.3 0.3 0.05
+}
+SquareManhole {
+  translation 0.6 0.6 0
+  name "manhole3"
+  size 0.3 0.3 0.05
+}
+SquareManhole {
+  translation 1.2 0 0
+  name "manhole4"
+  size 0.3 0.3 0.05
+}
+SquareManhole {
+  translation 1.2 0.6 0
+  name "manhole5"
+  size 0.3 0.3 0.05
+}
+SquareManhole {
+  translation 1.8 0 0
+  name "manhole6"
+  size 0.3 0.3 0.05
+}
+SquareManhole {
+  translation 1.8 0.6 0
+  name "manhole7"
+  size 0.3 0.3 0.05
+}
+UAV {
+  translation 0 0 0.04
+  name "uav0"
+  controller "uav0"
+}
+UAV {
+  translation 0 0.6 0.04
+  name "uav1"
+  controller "uav1"
+}
+UAV {
+  translation 0.6 0 0.04
+  name "uav2"
+  controller "uav2"
+}
+UAV {
+  translation 0.6 0.6 0.04
+  name "uav3"
+  controller "uav3"
+}
+UAV {
+  translation 1.2 0 0.04
+  name "uav4"
+  controller "uav4"
+}
+UAV {
+  translation 1.2 0.6 0.04
+  name "uav5"
+  controller "uav5"
+}
+UAV {
+  translation 1.8 0 0.04
+  name "uav6"
+  controller "uav6"
+}
+UAV {
+  translation 1.8 0.6 0.04
+  name "uav7"
+  controller "uav7"
+}
+Windmill {
+  translation -43.8656 -19.8433 0
+  rotation -7.19228e-09 2.6842e-08 1 0.523601
+}
+Windmill {
+  translation -44.258 -27.3356 0
+  rotation -7.19228e-09 2.6842e-08 1 0.523601
+  name "windmill_1"
+}
+Windmill {
+  translation -46.2448 30.573 0
+  rotation -7.19228e-09 2.6842e-08 1 0.523601
+  name "windmill_2"
+}
+Windmill {
+  translation -38.75 23.4 0
+  name "windmill_3"
+}
+SmallManor {
+  translation -50.35 11.25 0
+  rotation 0 0 -1 0.392394
+}
+CardboardBox {
+  translation -0.730157 -1.22891 0.3
+  rotation 0 0 1 -1.8325953071795862
+}
+TeslaModel3Simple {
+  translation -41.5139 4.34169 0.31
+  rotation 0 0 1 -0.2618053071795865
+}
+Pine {
+  translation -14.0083 -14.4828 0
+  rotation 0 0 1 2.61799
+}
+Pine {
+  translation -19.6195 -24.3783 0
+  rotation 0 0 1 2.87979
+  name "pine tree1"
+}
+Pine {
+  translation -22.0129 6.20205 0
+  name "pine tree2"
+}
+Pine {
+  translation -10.6926 -25.1339 0
+  name "pine tree3"
+}
+Pine {
+  translation -14.3441 14.5621 0
+  name "pine tree4"
+}
+Pine {
+  translation -26.6328 -7.1707 0
+  name "pine tree5"
+}
+Pine {
+  translation -9.37029 14.0209 0
+  rotation 0 0 1 -2.6179953071795863
+  name "pine tree6"
+}

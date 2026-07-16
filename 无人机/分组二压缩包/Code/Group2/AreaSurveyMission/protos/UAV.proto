@@ -1,0 +1,40 @@
+#VRML_SIM R2023b utf8
+# Describe the functionality of your PROTO here.
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/bitcraze/crazyflie/protos/Crazyflie.proto"
+
+PROTO UAV [
+  field SFVec3f translation 0 0 0.015 # Is `Pose.translation`.
+  field SFRotation rotation 0 0 1 0 # Is `Pose.rotation`.
+  field SFString name "uav" # Is `Solid.name`.
+  field SFString controller "uav"
+  field MFString controllerArgs [] # Is `Robot.controllerArgs`.
+  field SFString window "<generic>"
+  field SFString customData "" # Is `Robot.customData`.
+  field SFBool supervisor FALSE # Is `Robot.supervisor`.
+  field SFBool synchronization TRUE # Is `Robot.synchronization`.
+]
+{
+  Crazyflie {
+    translation IS translation
+    rotation IS rotation
+    name IS name
+    controller IS controller
+    controllerArgs IS controllerArgs
+    window IS window
+    customData IS customData
+    supervisor IS supervisor
+    synchronization IS synchronization
+    # 添加 Emitter 和 Receiver 设备
+    extensionSlot [
+      Emitter {
+        name "emitter"
+        channel 1
+      }
+      Receiver {
+        name "receiver"
+        channel 1
+      }
+    ]
+  }
+}
