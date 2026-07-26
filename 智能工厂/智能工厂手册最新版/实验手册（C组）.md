@@ -13,9 +13,8 @@
 ```
 学号_姓名/
 ├── Code/
-│   └── Group1/
-│       ├── BasicManufacturingMission/
-│       └── DynamicManufacturingMission/
+│   ├── BasicManufacturingMission/
+│   └── DynamicManufacturingMission/
 └── 学号_姓名.pdf
 ```
 
@@ -23,9 +22,9 @@
 
 ##### 1. 代码提交
 
-`Code/Group1/` 目录下的**完整代码仓库**为基本加工和动态加工场景下系统的 C 代码实现，即需要你补充完成的 `Code/Group1/BasicManufacturingMission/controllers/` 和 `Code/Group1/DynamicManufacturingMission/controllers/` 下各控制器的源代码。提交后所有控制代码应能直接在 Webots 中编译并运行。
+`Code/` 目录下的**完整代码仓库**为基本加工和动态加工场景下系统的 C 代码实现，即需要你补充完成的 `Code/BasicManufacturingMission/controllers/` 和 `Code/DynamicManufacturingMission/controllers/` 下各控制器的源代码。提交后所有控制代码应能直接在 Webots 中编译并运行。
 
-> **注意事项**：请连同框架代码一并提交完整的 `Code/Group1/` 目录，便于评审时直接编译运行。
+> **注意事项**：请连同框架代码一并提交完整的 `Code/` 目录，便于评审时直接编译运行。
 
 ##### 2. 实验记录
 
@@ -104,7 +103,7 @@
 
 **代码路径**：
 
-`/Code/Group1/BasicManufacturingMission/`
+`/Code/BasicManufacturingMission/`
 
 **系统组件**：
 
@@ -170,7 +169,7 @@
 
 **代码路径**：
 
-`/Code/Group1/DynamicManufacturingMission/`
+`/Code/DynamicManufacturingMission/`
 
 **系统组件**：
 
