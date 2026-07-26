@@ -78,3 +78,38 @@ void restarting()
     }
 }
 
+bool check_arm_low_battery()
+{
+    return false;
+}
+
+bool check_arm_state()
+{
+    /*
+     * 低概率随机模拟机械臂异常。
+     * rand() % 10000 < 5 表示约 0.05% 的单周期异常概率。
+     * 概率不能太高，否则机械臂会频繁重启，主任务难以推进。
+     */
+    static int error_once = 0;
+    if(!error_once){
+        int abnormal = (rand() % 10000) < 5;
+        if (abnormal) {
+            error_once = 1;
+            printf("Arm%d: abnormal state detected, switching to Restarting.\n", this->id);
+            this->arm_fault[this->id] = 1;
+            this->previous_mode = this->mode;
+            return true;
+        }
+    }
+    return false;
+}
+
+void reportLowBattery()
+{
+    printf(
+        "Arm%d: low battery before Processing, battery_level = %.2f%%\n",
+        this->id,
+        this->battery_level
+    );
+}
+

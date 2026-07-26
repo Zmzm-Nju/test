@@ -5,6 +5,7 @@
 
 #include "conveyorbelt.h"
 
+bool check_conveyor_wait();
 
 
 void waiting();
