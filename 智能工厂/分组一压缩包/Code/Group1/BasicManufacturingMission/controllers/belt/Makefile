@@ -17,7 +17,7 @@
 # You may add some variable definitions hereafter to customize the build process
 # See documentation in $(WEBOTS_HOME_PATH)/resources/Makefile.include
 
-C_SOURCES = conveyorbelt.c task.c message.c main.c monitor.c
+C_SOURCES = conveyorbelt.c message.c main.c monitor.c
 
 ### Do not modify: this includes Webots global Makefile.include
 null :=
